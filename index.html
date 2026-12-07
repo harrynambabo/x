@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>크리티컬 레전드 KR 위키</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="mobile-menu" id="menuBtn" aria-label="메뉴">☰</button>
+    <a class="brand" href="#"><span class="brand-mark">CL</span><span><b id="brandName">크리티컬 레전드</b><small id="brandSub">KR 게임 데이터베이스</small></span></a>
+    <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="게임 정보 검색... (예: 무기, NPC, 아이템)" autocomplete="off"><kbd>검색</kbd></div>
+    <div class="top-actions"><button class="lang-toggle" id="langBtn" type="button">English</button><a class="source-link" id="sourceLink" href="https://trello.com/b/bO9NwMPD" target="_blank" rel="noopener">원본 Trello ↗</a></div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-heading" id="sideHeading">데이터 카테고리</div>
+      <div id="nav"></div>
+      <div class="side-foot" id="sideFoot">원본 보드의 목록 구조를 기반으로 정리</div>
+    </aside>
+    <main class="main">
+      <section class="welcome" id="welcome">
+        <div class="eyebrow">COMMUNITY GAME DATABASE</div>
+        <h1 id="welcomeTitle">크리티컬 레전드 <span>[KR]</span></h1>
+        <p id="welcomeTagline">게임 정보, 스타일, NPC, 아이템과 각종 자료를 빠르게 찾아보세요.</p>
+        <div class="stats" id="stats"></div>
+      </section>
+      <section class="toolbar">
+        <div><div class="eyebrow" id="sectionEyebrow">CATEGORY</div><h2 id="sectionTitle">카테고리를 선택하세요</h2></div>
+        <label class="archived"><input type="checkbox" id="showArchived"> <span id="archivedText">보관된 카드 포함</span></label>
+      </section>
+      <div id="resultsInfo" class="results-info"></div>
+      <div id="cards" class="cards"></div>
+      <div id="empty" class="empty" hidden>검색 결과가 없어요. 다른 검색어를 입력해 보세요.</div>
+    </main>
+  </div>
+</div>
+<div class="modal-backdrop" id="modal" hidden>
+ <article class="modal">
+  <button class="modal-close" id="closeModal" aria-label="닫기">×</button>
+  <div id="modalContent"></div>
+ </article>
+</div>
+<script src="app.js"></script>
+</body></html>
